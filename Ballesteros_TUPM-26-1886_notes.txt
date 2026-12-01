@@ -1,0 +1,5 @@
+Student:Ballesteros
+Student ID:TUPM-26-1886
+Seed digit:6
+ID sum:31
+Verification value: 347

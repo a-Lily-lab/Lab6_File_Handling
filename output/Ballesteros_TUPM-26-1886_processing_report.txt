@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+--------------------------------------
+Last Name: Ballesteros
+Student ID: TUPM-26-1886
+Seed Digit: 6
+ID Sum: 31
+Verification Value: 347
+Dataset Sample Size: 81
+Valid Records: 81
+Average Global ACtive Power: 3.917
+JSON File: Ballesteros_TUPM-26-1886_record.json
+Backup File: Ballesteros_TUPM-26-1886_record.csv
